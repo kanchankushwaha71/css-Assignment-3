@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: gray;
+    width: 100%;
+}
+
+
+header{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+
+header div{
+    color: purple;
+    text-align: center;
+    font-style: italic;
+    font-weight: bolder;
+    height: 200px;
+    width: 500px;
+    background-color: white;
+    border-radius: 25px;
+    border: 10px solid red;
+    box-shadow: 10px 10px purple;
+    padding: 25px;
+}
+
+.section1{
+    /* display: flex; */
+    position: relative;
+    justify-content: space-between; 
+    align-items: center;
+    height: 800px;
+    flex-wrap: wrap;
+    gap: 80px;
+
+    width: 100%;
+    background-color: gray;
+    border: 10px solid green;
+    
+ /* flex-direction: row;  */
+}
+
+.box1{
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border-radius: 10px;
+    border: 10px solid red;
+    box-shadow: 10px 10px purple;
+    top: 10px;
+    left: 20px;
+    position: absolute;
+}
+
+.box1 h3{
+    color: purple;
+    font-style: italic;
+    padding-top: 10px;
+    float: center;
+    padding-left: 10px;
+}
+
+
+.box2{
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border-radius: 10px;
+    border: 10px solid red;
+    box-shadow: 10px 10px purple;
+    top: 20px;
+    right: 20px;
+    position: absolute;
+}
+
+
+.box3{
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border-radius: 10px;
+    border: 10px solid red;
+    box-shadow: 10px 10px purple;
+    bottom: 20px;
+    left: 20px;
+    position: absolute;
+}
+
+.box3 h2{
+    color: purple;
+    font-style: italic;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+
+.box3 h2 p{
+    color: purple;
+    font-style: italic;
+}
+
+.box4{
+    height: 300px;
+    width: 200px;
+    background-color: white;
+    border-radius: 10px;
+    border: 10px solid red;
+    box-shadow: 10px 10px purple;
+    bottom: 20px;
+    right: 20px;
+    position: absolute;
+}
+
+
+.box4 h4{
+    color: purple;
+    font-style: italic;
+    text-align: center;
+}
+
+.box4 h6{
+    color: purple;
+    font-style: italic;
+    text-align: center;
+    padding-left: 10px;
+}
+.section2{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    height: 500px;
+    width: 100%;
+    
+    
+}
+
+
+.section2 .welcome-page{
+    background-color: green;
+    border: 10px solid blue;
+    height: 500px;
+    width: 80%;
+    padding-left: 10px;
+    float: left;
+
+}
+
+
+.welcome-page h5{
+    text-align: center;
+    font-size: larger;
+}
+
+
+.two-col{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+    align-items: center;
+    background-color: yellow;
+}
+ 
+.col{
+
+    
+}
+.list li{
+    padding:  6px 0;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.other-title{
+    text-align: center;
+    font-size: 26px;
+    background-color: yellow;
+}
+.other-text{
+    background-color: yellow;
+    text-align: center;
+    gap: 20px;
+}
